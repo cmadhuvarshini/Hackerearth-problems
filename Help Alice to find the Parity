@@ -1,0 +1,8 @@
+L,R=map(int,input().split())
+def c_odd(n):
+	return (n+1)//2
+t_odd=c_odd(R)-c_odd(L-1)
+if t_odd%2==0:
+	print("even")
+else:
+	print("odd")
